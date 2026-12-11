@@ -1,0 +1,578 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-4/rare-art-4/lib-uttararmacharit00bhavgoog-text/act-v.html">
+<link rel="prev" href="act-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=6f1aecfb5d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ACT V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-act-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ACT V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Uttara Ráma Charita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uttara-rama-charita-prelude.html" class="md-nav__link">
+<span class="md-ellipsis">
+UTTARA RAMA CHARITA. PRELUDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ACT. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ACT V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="act-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ACT V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-act-v" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ACT V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-act-v" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ACT V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-act-v">Chapter 2: ACT V<a class="headerlink" href="#chapter-2-act-v" title="Permanent link">&para;</a></h1>
+<h2 id="21-act-v">2.1 ACT V<a class="headerlink" href="#21-act-v" title="Permanent link">&para;</a></h2>
+<p>(A voice behind the scenes).—Ho soldiers! Succour has come to us! Succour has come. Surely here is Chandraketu advancing, having heard the noise of our fight, in a chariot drawn’ by swift horses, which bound along rapidly, being furiously urged on by Sumantra, having his banner-pole of Kovidéra wood agitated by the joltings of the car. Enter Chandraketu with his bow in his hand in a chariot driven by Sumantra, wearing on his face an expression of wonder, joy, and excitement. Chandraketu.—Noble Sumantra! look, look! This hero boy of unknown lineage, having his lovely face flushed with slight anger, having his five locks dancing up and down, showers in the front of battle a rain of arrows upon my troops with his bow, the points of which continually twang with the string. Wonderful f. The pupil of the hermits excites my admiration, whose arrows flame by thousands on all sides among the dense array of my soldiers, in a manner that is awful on account of the cracks produced by the cleaving of the sutures of elephant’s cheeks, and who thus contending aidless resembles a new stripling’ scion of the house of Raghu. _ Sumantra.—Prince! Mayest thou live long! Having beheld this boy like thee in form, exceeding in might gods and demong, ° I call to mind Raéma when he had taken in hand his bow to destroy the foes of Vigvémitra’s sacrifice. - Chandraketu.—But my heart is ashamed because many direct. - their efforts against him alone. For this boy alone is surrounded ~ by my soldiers, who hold in the broad palms of their ‘hands multitudes of weapons, fiercely flashing in the work of war, whose chariots ring with tinkling golden bells, whose elephants resembling clouds rain an abuudant shower of ichor. Sumantra.—Dear boy ! What could these soldiers do against him if they were united? Much more are they helpless when scattered.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup> Chandraketu.—Noble sir, make haste, for this warrior has begun to make a great carnage among our dependants. For the hero pouring forth the roar of his. bow string, which gives pain to the ears of the herds of elephants that howl in the mountain thickets, swollen by the loud roar of drums, covers the ground with heaps of heads severed from the trunks which are still struggling, and so makes it as it were strewn with food rejected ‘ by the wide mouth of death sated with slaughter. Sumantra (to himself). —How can I allow dear Chandraketu to engage in single combat with such a warrior ? (thinking) but I have grown old in the service of Raghu’s line, and know their hereditary usage, and now that the crisis has arrived, what way is there of preventing the fight ?, Chandraketu (with astonishment, shame and excitement).— Alas my troops have retired on every side! Sumantra (gesticulating the rapid motion of the chariot).— Prince! long mayest thou live! that hero is within call of thee. Chandraketu (imitating the expression of aman who has forgotten something).— What name did the heralds proclaim as his? Sumantra.—My child! they called him Lava, Chandraketu.u—Ho ! great-armed Lava! what hast thou to do with these soldiers? Here I am, attack me, let fire be quenched in fire. Sumantra.—Prince! look, look! Being summoned by thee this youthful hero turns back from the slaughter of the army, as a haughty lion’s whelp, on hearing the roar of the cloud, from destroying the ranks of elephants.</p>
+<p>Enter Lava with swift and haughty step. Lava.—Bravo! prince! bravo! ‘Truly thou art in very deed a descendant of Ikshvéku: therefore I have arrived.</p>
+<p>(A great tumult is heard behind the scenes.) Lava (turning round impetuously).— What do the leaders of the army though defeated return eager for battle, and taking<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">2</a></sup></p>
+<p>[ 69 J heart now attack me. Curse on the wretches. Let this great and confused roar of the host rising on every side like the flood of the sea agitated by the wind of the last day, be swallowed by the accumulated flame of my fierce anger, which is like the submarine fire from the mouth of Badavd! stirred by the craslx of falling mountains. (He walks round.) Chandraketu.—Stop, boy, stop. Thou art dear to me even from thy wonderful eminence of yirtue, therefore thou art my friend; whatever is mine is thine also ; then why dost thou deal carnage among thy own dependants? Surely I Chandraketu am the only touchstono of thy proud valour. Lava (turning round with joyful excitement).—Oh! gentle, and stern at the same time is the purport of the heroic speech of the high-minded prince of the race of the Sun, Then what have I to do with these? I will meet* him alone.</p>
+<p>(A fresh tumult behind the scenes.) Lava (with anger and disgust).—Alas! alas! I am insulted by these men again and again impeding my meeting with the hero. (Jle advances towards them.) Chandraketu.—Noble one! behold this sight worthy to be beheld. This hero, having his eyes fixed* on me with pride that extorts admiration, having his bow raised aloft, being followed behind by my army, resembles a cloud that bears the bow of Indra, being driven to and fro by a veering* wind. Sumantra.—The prince is only just able to see him, but I am simply overpowered with amazement. Chandraketu.—Listen, kings! Shame to you and shame to me, that you have thus girded up your loins to battle innumerable,<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">3</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">4</a></sup> sheathed in mail against one wearing the holy deer-skin as a garment, mature in age against one whose body is lovely by reason of youth. ' Lava (perturbed).— What! does he even pity me? (Reflecting.) Good! in order to prevent waste of time I will paralyse the hosts with the weapon of stupefaction, (Throws himself into an attitude of contemplation.) Sumantra.—Pray, why do the shouts of the soldiers in our army suddenly die away ? Lava.—Now I will see that haughty one.. Sumantra (excitedly).—My son! I think that boy has employed the paralysing weapon. Chandraketu.— What doubt can there be on that point? A terrible blending, so to speak, of darkness and lightning afflicts the eye of the soldier even when opened,’ for it is first swallowed by gloom and then set free ; moreover this army stands motionless as if in a picture; surely it must® be the weapon of stupefaction darting forth with unmeasured power. Wonderful!’ Wonderful ! The heaven is overspread with stupefying weapons, black like the darkness accumulated in forests within the bowels of hell, the flame of which gleams with a yellow brightness like that of brass flashing when melted, which are scattered abroad by winds boisterous and terrible as those which usher in the last day,&gt; as if with the peaks of the Vindhya mountains where the dark clouds assemble, and whose ravines are gilded with the lightning. Sumantra.—But whence can he have derived the knowledge of the stupefying weapons? Chandraketu.—I suppose from the revered Valmiki.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">5</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">6</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">7</a></sup> Sumantra.—He. has no familiarity with the use of weapons, especially the stupefying weapons. For surely these were the children of Krigdésva, and went from Kricdsva to Vigvamitra, and then by transmission from him they rested upon Rémabhadra. Chandraketu.—But other men in whom the light of saintly power greatly abounds, coz--osers of mantras, of themselves obtain intuition of the arms, .. Sumantra.—My son! be on thy guard, the hero has returned.</p>
+<p>Lhe two princes with reference to one another, t atteameh aan Heavens! the youth is of engaging countenance.</p>
+<p>Observing one another with love and affection. Can it be our chance meeting, can it be the excellence of his qualities, or an ancient acquaintance, the bonds of which were drawn firm in a previous birth, or some relationship between us two unknown by the power of fate, that disposes my heart to respectful attention on beholding him. Sumantra.—F requently this is the way of living beings, that one person feels an ardent affection for another, which the inhabitants of the world call friendship of the eye and love at first sight; wise men say that that love is indescribable and causeless. There is no preventing that partiality which is causeless, for that is a thread composed of affection knitting together the inmost hearts.</p>
+<p>The two youths with reference to one another (observing one another with affection and interest.) How am I to discharge arrows against this body, lovely like nn ee a polished jewel, on meeting which my frame through desire of embracing it, has its “fell of hair” erect? f But what resource have [in dealing with one who has displayed his keeu valour<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">8</a></sup> unless I employ weapons, or what is the use of that weapon of which such a man is not made the mark? What will he say of me, if I thus turn back to-day, though weapons are uplifted? For the code of honour of warriors, being stern in its spirit, hems the course of affection. Sumantra (observing Lava, to himself, ‘weeping)—Heart why dost thou form impossible surmise;? That which was the germ of my hopes, was early blasteu_sy fate; when the creeper has already been cut down, whence can there be the sprouting of a flower ? Chandraketu.—Noble Sumantra, I descend from the car. Sumantra.—For what reason dost thou so? Chandraketu.—In order that this hero may be honoured by me, and also, noble one, that the custom of the warrior caste may be observed, “Men in chariots do not fight with men on foot,” so say those that know the law. (Sumantra to himself).—Alas! I am brought into a dilemma. How can one like me forbid a righteous proceeding, or how can ho approve an action of which rashness is the only méfive ? Chandraketu.u—When even the elders of my family consult ° the noble one, my father’s dear friend, on doubtful questions of virtuous observance, pray, why does the noble one now hesitate ? Sumantra.—Prince long mayest thou live! This intention of thine is righteous./ This is the law of chivalry, this is the everlasting code of honour, for this is the path of heroic action of the lions of the house of Raghu. Chandraketu.—A speech which becomes thee, noble sir,’ ‘Thou knowest the chronicles, and the legends, and the treatises of law, and the custom of the House of Raghu. Sumanira (embracing him with tears of affection).—Dear boy ! how few indeed are these days that have passed since thy dear father, the slayer of Indrajit, was born! His son follows his heroic conduct. Auspiciously has the race of Dagaratha<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">9</a></sup> Chandraketu.—When the eldest of Raghu’s house is without an heir, how can there be true transmission of our race? Reflecting on this, the three other elders of our family are tormented with grief. Sumanira.— Alas! torturing to my inmost heart are these words of Chandraketu. Lava.—Woe is me! My feelings are of a mixed kind. As the kumudini joys when the moon arises, so does my sight when he appears; but this arm of mine longing for battle, which has fixed its love on my heavy bow, voiceful with the string which — + resounds with a terrible twang," clearly reveals its awful heroic’ ardour. ees Chandrahetu (makes as if he were descending from a chariot).— Noble one! Chandraketu of the race of the sun respectfully salutes thee. Sumantra.—May the Boar, the everlasting god, bestow on thee unconquered, holy, and transcendant might like that of Kakutstha for the attainment of success. ' Moreover, may the god, \~ the sun, who is the father of thy race, befriend thee in fight ; may Vagishtha,* who is the spiritual father even of thy fathers, give thee joy; mayest thou have the might of Indra, of Vishnu, of clang of Réma’s bowstring and of Lakshmana’s give thee victory. Lava.—Prince! since thou truly appearest exceedingly splendid when in thy chariot, spare me this excess of courtesy. Chandraketu.—Then let my distinguished foe for his part adorn another chariot. Lava (addressing himself to Sumantra).—Noble one! Cause the prince to ascend his chariot. Sumantra.—Do thou also comply with the request of Chandraketu.,<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">10</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">11</a></sup> Lava.—What hesitation can there be about employing one’s ‘own implements? But we are dwellers in the forest unaccustomed to the management of chariots. Sumantra.—Thou knowest, my son, how to behave in accordance with dignity and courtesy; if, moreover, Rémabhadra, the descendant of Ikshv&amp;ku, were to behold thee such as thou art, then his heart would gush with affection. Luva.—Reverend Sir! that Royal Sage is said to be a good man (with an expression of shame.)/ We indeed are not so evilly disposed as to impede sacrifices ;'° moreover, who in this world does not greatly respect that king on account of his virtues? Nevertheless, that speech of the guardians of the horse did indeed cause me to be moved with wrath because it insulted the whole warrior tribe. Chandraketu (smiling).—Dost thou feel indignation even at the excess of my father’s* glory ? Lava.—Never mind whether I feel indignation. or not. But I ask this question. Since we hear that the king of the race of Raghu possesses self-restraint—he is not himself insolent, nor does insolence spring up among his subjects—how comes it that his men utter a speech fit only for Rakhasas? . The sages say, that ‘‘the speech of R&amp;khasas becomes only the haughty and overweening; that is the source of all enmities, for that is the bane of the world.” In such words they blame that kind of speech, but the other kind they praise” * And wise men call that same speech which is true and agreeable, which distils the objects of desire like milk, which banishes misfortune, which produces fame, which destroys sin,—the cow, the mother of prosperity.” Sumantra.—This boy, the pupil of Valmiki, of purified. character, speaks in a manner which must have been acquired by means of the teaching of sages.<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">12</a></sup> Lava.—But as to thy question, Oh Chandraketu ! “ Dost thou feel indignation at the excess of my father’s glory ?” I have this to ask—Are the virtues of the warrior-caste restricted in their manifestation to one individual? Sumantra.—Thou dost not know the king of the race of Ikshvaku. Therefore cease from asserting too much. Thou hast certainly displayed thy courage by the slaughter of the soldiers. But thou oughtest not to revile the subduer of Jémadagnya. Lava (laughing).—Noble Sir! suppose that king is the subduer of Jémadagnya, what cause for boasting is there in this?.. Since it is a well-known fact that in speech consists the might of Brahmans; but the might of the two arms—that belongs to Kshatriyas; the Brahman Jémadagnya was one who took weapons in hand; what praise to that king for subduing him? Chandrahetu (with an air of agitation).—Noble Sir! noble sir! pray, no more useless discussion. /” This now is a new wonderful incarnation of the Supreme Soul, in whose eyes even the revered son of Bhrigu is no hero, and who does not know the holy actions - of my father, by which the boon’ of security was obtained for the seven worlds. . Lava.—Why who does not know the exploits and the greatness of the lord of Raghu’s race? Although something might be said—but I suppress it. ‘Those old men are people whose deeds are not to be canvassed: let them be. What in ‘them is worth describing ?? For those whose glory is perfect in ‘the conquest of the wife of Sunda are the great ones in the world. And those three fearless steps* which were made in the battle with<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">13</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">14</a></sup><sup id="fnref:p88-3"><a class="footnote-ref" href="#fn:p88-3">15</a></sup> Khara; and Réma’s skill in subduing the son of Indra—on that head also people are well-informed. Chandraketu.—Oh thou that hast broken ‘through all bounds of decorum in reproaching my father, in truth, thou pratest overmuch. ‘Lava.—Ha! he frowns even at me., Sumantra.—Their anger has blazed forth.,”For trembling produced by wrath, agitates their hair fastened up in a circular form ;* their eyes which are naturally a little red, like the leaf of the pink lotus, assume a fiery glow; their faces, on accountsof the curving of their eyebrows suddenly dancing, wear the beauty of the moon with its spot made prominent, or of a lotus over which bees are hovering. The Princes.—Then let us depart hence to ground suitable for battle. (Exeunt.) Here ends the Fifth Act, called the Valour of the Princes.</p>
+<p>ACT VI.</p>
+<p>_ Enter a pair of demigods with a glittering chariot. Male Spirit.—Ha! the valorous deeds of these two princes of the race of the sun who have suddenly engaged in a terrible combat, having the spirit of their warrior-caste kindled to a flame —deeds that confound with gmazement gods and giants! For, my beloved, behold ! behold YA f them, straining the bow on which the bells tinkle like gingling bracelets, loud resounding, and the string and notches of which make a terrible twanging, and so showering arrows, with locks dancing unceasingly,, the marvellous combat deepens, terrible to the a And for the encouragement of both the champions is sent forth, deep like that of a cloud, the booming of the celestial drum. /Therefore let us discharge continually on both these heroes a rain of flowers, the continued falling of which is delightful on account<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">16</a></sup> of numerous and lovely full-blown golden lotuses, which is fragrant with the nectar of a multitude of tender jewel-buds from the trees of the immortals. Female Spirit.—But why has the heaven in a moment become yellow by means of a streak of lightning suddenly flashing forth ? Male Spirit.—What! does there indeed now take place the opening of the lids of the eye of Civa set in his forehead, flashing forth with a brightness like that of the sun whirled round by the whirlings of Twashtri’s wheel ? (reflecting) Ah! I perceive the boy Chandraketu has omployad the fire-weapon to which is to be attributed this accumulation of masses of flame. / For the circles of chariots have indeed fled with their bannérs and chowries singed and besmirched :* these points of flame on the borders of the silk of the curved pennons produce the illusion of a momentary painting with saffron.° Wonderful ! Here has gone forth the adorable fire, the stream of whose sparks is broad like the very terrible flashing forth of the fragments of the thunderbolt, terrible with a host of towering, unruly, greqdy tongues of flame. And vehement is its scorching heat on all sides, therefore screening my beloved with my body I will go to a distance. (Does so.) Female Spirit.—Happily is the heat kept off from me, whose rolling eyes are half closed from delight, by means of contact with the body of my lord, which is cool like a necklace of pure pearl, smooth, and vast. Male Spirit.—Ha! what so great thing have I done? But the truth is: a beloved friend without doing any special act drives away sorrow by joy, for whoever has a dear friend, has a<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">17</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">18</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">19</a></sup> Female Spirit.—How is this? The face of heaven is overcast with rain-clouds dark like the neck of a love-intoxicated peacock, which are adorned with the play of streaks of lightning moving around with frequent and fitful flashes. Male Spirit—Ha! ha! This indeed is the power of the water-weapon employed by prince Lava. What doI see? The fire-weapon is quenched by the meeting of thousands of rain showers continually going on. Female Spirit.—It delights me ! It delights me. Male Spirit—Oh! oh! Alas! alas! Everything in excess is harmful, for all creatures tremble, being thickly covered with darkness rendered dense by clouds hoarsely roaring with the tumult caused by a series of violent winds, as if they were struggling’ in the terrible cavernous jaws of Civa opened to swallow the world at one gulp, as if they had entered the maw of Vishnu, all his senses being torpid in his sleep of devotion at the end of a yuga. Bravo! my child Chandraketu! bravo! opportunely hast thou launched the weapon of the wind. The clouds though numerous have been dispersed somewhere by the wind, as real knowledge disperses the delusive appearances superinduced upon Brahma.” Female Spirit.—My lord! who now is this who whirling round the lappet of his outer garment® with hand uplifted in an agitated manner, having forbidden from afar with gentle words the martial toil of these two princes, causes his chariot to descend between them. Male Spirit.—This is the lord of the house of Raghu having returned from the slaughter of Cambika. Having heard the shout sent forth by the mighty hero, and stopped their combat<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">20</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">21</a></sup><sup id="fnref:p91-3"><a class="footnote-ref" href="#fn:p91-3">22</a></sup> through respect for it, Lava is calmed and Chandraketu also is bending humbly. May prosperity befal the king by being united to his sons, Therefore let us leave this place.</p>
+<p>[Exeunt Spirits.</p>
+<p>Here ends the Visnkambhaka. Then are discovered Rama with Lava and Chandraketu in a suppliant posture. Rdma (descending from the chariot Pushpaka).—Oh! Chandraketu, moon of the race of the Sun, come quickly,' and embrace me closely; let the burning even of my heart be allayed by means of thy limbs cool like a lump of snow. Réma (raising him up and embracing him with tears of affection).—Is there health in thy body which bears the celestial weapons? Chandraketu.—I have health by reason of my good fortune in obtaining the friendship of Lava of very wonderful deeds, and pleasing aspect, therefore I have a request to make. May my father look upon this excellent? hero with as kind an eye as he looks upon me, or even more kindly. Réma (observing Lava).—TI rejoice to see that this friend of my child is of very dignified ‘appearancd, like the science of arms incarnate in corporeal form to deliver the worlds, like the duty of Kshatriyas having assumed a body to protect the ) Vedas, that treasure house of wisdom ; like an assemblage of all the powers, or a collection of all the virtues, like the aggregate of everything in the shape of merit in the universe standing outwardly manifested before us. Lava.—Ha! this great hero is of august presence and appearance; the one great abiding place of security, affection, and devotion, like the condescension of exalted virtue having become incarnate.” Strange to say—my enmity has ceased, affection full of gladness springs up, that haughtiness departs,<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">23</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">24</a></sup> I know not where; modesty summons me, having seen him I am in a moment from some inexplicable cause subdued, or rather the fact is that great men possess an inexplicable but potent overawing influence like that of objects of religious adoration. Raéma.—Ha! What is this that on a sudden gives me rest from my grief, and fills my heart with affection from some unknown cause? Or rather, that saying “ affection has regard to obvious causes” is contradicted by experience.“ Some mysterious internal cause binds things together, and friendships do not depend upon outward qualities, for the lotus’ expands at the rising of the sun, and the moongem streams when the coldrayed moon appears. Lava.—Chandraketu! who is this ?? Chandraketu.—Surely this is my revered father. Lava.—Then according to right, he is mine® also, for thou didst say, oh dear friend, that whatever was thine, was mine. But there are four heroes of the story of the Ramayana that enjoy this title with respect to thee; tell me his particular designation. Chandraketu.—Surely this is my eldest father. Lava (joyfully)— What! Is this the lord of the race of Raghu? Auspiciously has this happy day dawned upon me, in that Ihave seen this king. (Looking at him modestly but with eager curiosity). Father! Lava, the pupil of Valmiki, respectfully salutes thee. Rama (affectionately).—Oh hero! long mayest thou live! come hither (embracing him affectionately). My child! away with this excessive modesty. Again and again fold me in a close embrace. Thy touch firm, smooth, and soft like the middle-leaf of a lotus which is full-blown and therefore tough, delights me, being cold like the nectar of the moon and the juice of sandal wood.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">25</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">26</a></sup><sup id="fnref:p93-3"><a class="footnote-ref" href="#fn:p93-3">27</a></sup> Lava.—To think that this hero should show such causeless affection toward such a one as Iam! But I committed acts of hostility against him through ignorance, in that I insolently carried my rude behaviour even to the taking up of arma. (Aloud). Let my father forgive the childish folly of Lava. Réma.—What fault did my child commit? Chandraketu.—Having heard the proclamation of my father’s fame he played the man against the guardians of the horse. Rama.—Surely this is the proud distinction of the warrior-caste. A man of valour cannot endure that the fame of the valour of others should be spread abroad ; such is his real and genuine character, because it has been so fixed by nature; if the God, the author of day, burns unceasingly with his rays, docs not the fire-stone as if insulted vomit flames ? Chandraketu.—Eveu the wrath of this hero is glorious. For let my father observe ; by means of the weapon of stupefaction employed by my dear friend, our armies are fixed motionless on ‘every side. Rama (having looked).—My dear Lava, let the weapons be withdrawn, and do thou, Chandraketu, comfort the forces ashamed on account of having been paralysed. Lava.—As my father commands (he assumes an attitude of meditation). ‘ Chandraketu.—As thou biddest (he departs). Lava.—The weapon is recalled. Rdma,—My child these weapons, which can only be employed and withdrawn by means of a secret charm, are handed down by tradition, The seers, Brahma and others, having performed penances for more than a thousand years for the advancement of religion, had these weapons revealed to them, being their own glories, the yésult of penance. Then the reverend Kricésva told the secret knowledge of the whole lore of the mantras to Vigvamitra of the race of Kuga, who had been his pupil for more than a thousand years, and that revered man communicated it tome. This ..was the previous order of tradition. But how didst thou obtain it, noble youth ? this I ask. Lava.—The weapons revealed themselves to us two spontaneously. Rama (reflecting).—Is it not possible? Wonderful greatness may be caused by the ripening of exalted merit. But why dost thou use the word “ two”? Lava.—We are twin brothers. Réma.—Where then is that other brother ? (A voice behind the scenes).—Bhandéyana! Bhandayana! Friend! Sayest thou not that there truly is a fight taking place to-day between Lava (long may he live) and the soldiers of the king of men? That being so, let the title of Supreme Lord to-day become extinct in the worlds; let those of the warrior-caste that boast’ themselves in arms to-day be humbled. Réma.—Who now is this with hue dark-blue like a sapphire, that by his voice alone makes my hair stand erect, so that I am like a hadamba tree suddenly breaking out into blossom at the deep sound of a dark-blue cloud in the beginning of the rains. Lava.—This is that elder brother of mine, Kuga by name, who has returned from the hermitage of Bharata. Réma (with eagerness).—My child call him also here. (Long may he live!). Lava.—So be it. (He advances towards Kuga.)</p>
+<p>Enter Kuga. Kuga (brandishing* his bow with wonderful delight and courage).—If there should be a fight with the kings of the race of the Sun, who from the time of Manu the son of Vivasvat have offered to Indra the tribute of protection,’ and kindled the fire of their own warrior might to consume the overweening, then fortunate would be this bow, the string of which is illuminated<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">28</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">29</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">30</a></sup> with the terrible points of flame that flash forth from the fiery arms. (He advances with haughty strides.) Rama.—There is a marvellous excess of heroism in this warrior boy. His look counts as stubble the best prowess of the three worlds ; his stride firm and proud seems to shake the earth; even in boyhood he possesses massiveness like that of a mountain: can it be the incarnation of the heroic sentiment or of pride hither advancing ? Lava (advancing towards Kuga).—Victory to my noble brother. Kuga.—My brother (long mayest thou live)! What indeed is this news that I hear of war, war ? Lava.—Whiatever this may be, let my brother lay aside his haughty bearing, and treat this hero with modest respect. Kuca.—Why ? Lava—Here stands the king, the lord of Raghu’s race, and he shows affection to us twain, and longs for thy approach. Kuga (reflecting).—Dost thou mean the hero of the legend of the Ramayana, the protector of the Vedas ?” Lava.—The same. Kuga.—That great-souled hero is one whose sanctifying sight is to be desired, but I cannot conceive in what way he is to be accosted by me. Lava.—lle must be addressed with the same respectful salutation as a spiritual guide. Kuga.—How in the world can that be ? Lava.—The most high-minded gentleman Chandraketu, the son of Urmild, out of friendship addresses me with the title of dear companion, therefore on account of those my relations with him that royal sage is our spiritual father. Kuga.—In the present case respect though shown even toa Kshatriya is not blameable.*<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">31</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">32</a></sup> Lava.—Liet my noble brother behold this great hero, the excellence of whose various superhuman actions may be inferred _ from his form, majesty, and dignified reserve. Kuga (observing him).—Oh! full of kind condescension is hi8 appearance and of sanctifying power is his majestic presence; rightly did the bard of the Ramayana develop the goddess speech into the form of that poem." Réima.—Come hither, youth (may thy days be many). Through nffection Iam eagerly desirous to embrace thy body, which is smooth and sleek like a cloud filled with water. (Having embraced him, to himself ).—Can this boy be my child? For when I embrace‘him, he, as it were, bedews my body with a stream of nectarous humour, as if he were the essence of love produced in the body poured forth from every limb, as if he were my soul’ standing without me revealed in bodily form, as if he were created by the gushing of my heart agitated with great joy. Lava.—Father the fiery-rayed one beats hot upon the brow, therefore take a seat for a moment in the shade of this ¢é/a tree. Rdma—As it seems good to my dear boy.</p>
+<p>(They all walk round and sit down.) Rama (to himself ).—Ha! though joined with modesty, the ways of Kuca and Lava, their gait, their attitude, their manner of sitting, and so on, suggest imperial rank, and the unartificial charms of their elegance proclaim’ a person beautiful and attractive to all men, as those charming rays indicate a flawless jewel, or the drops of nectar an expanded lotus. And I see in them abundantly manifested the beauty of the. princes of the race of Raghu.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">33</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">34</a></sup> Their body is dark-blue like the neck of a full-grown’ pigeon; they have the neck of a bull, with symmetrically developed limbs ;* their look is steady like that of a calm lion, and their voice is strong like that of the drum of rejoicing. “(Observing them carefully.) Fla! not only does their form resemble mine, but various resemblances to the daughter of Janaka are evident in this pair of boys, for him who has the senso to see them." Surely that face of my darling, beautiful like a young lotus, has as it were, again been submitted to my eyes. (THéré id the same "stamp of upper lip, beautiful with the gleam of teeth white like pearl, and the same fascinating ears, and although the eyes are red and blue,* nevertheless there is in them the same virtue of beauty. This is that very wood, inhabited by Valmiki, where indeed the queen was abandoned, and the appearance of the two boys tallies completely ; but whether the weapons were spontaneously revealed, on that head I feel doubt; I wonder whether that permission to pass to her offspring, which I gave to the arms at the time I was contemplating the picture, can have taken effect, for the weapons did not pass without formal transference even among men of old time; but while my soul is distracted with doubt, this exceeding joy of my heart gives it confidence. eeping.) Then I must manage to question these boys on some pretext. .. Lava.—Father, what means this? Thy face, which gives prosperity to the worlds, has attained by means of a flood of tears the beauty of a dew-besprinkled lotus. Kuca.—Oh my dear brother! of course without the queen Sita what must not the grief of Rama be like? For truly the whole world becomes a wilderness on the loss of the beloved;<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">35</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">36</a></sup><sup id="fnref:p98-3"><a class="footnote-ref" href="#fn:p98-3">37</a></sup> and that love he felt was so great, this separation also is endless; why dost thou ask such a question as if thou hadst not studied. the Ramayana? Réma (to himself ).— Alas! they are talking of Sita as if they were perfect strangers. Enough of questions. Cursed heart! What is the meaning of this causeless distracted emotion of thine ? And as I have revealed the agitation of my heart, I am thus pitied even by these boys. Well! I will conceal it by turning the conversation to other matters. (Aloud). My children, there is a poem named Rémiyana, the outpouring of the eloquence of the reverend Valmiki, the panegyric of the race of the Sun; I wish out of curiosity to hear some few passages in it. Kuca.—'That whole composition has been frequently studied by us. Now there recur to my memory these two verses in the last canto of the book that describes the youth of Rama. Rama.—Let my darling repeat them. Ku¢a.— Sité was naturally dear to the great-hegrted Rama, but that dearness she increased by her own virtues ifn the same way Réma was dearer even than life to Sit4, but their hearts alone know their mutual affection.” - Réma.—Alas! very terrible is the shock to my inmost heart. Alas! my queen, even so it was. Ha! ha! The occurrences of the world afflict us, ending in the grief of separation, for their condition is painful owing to unaccountable reverses of fortune. Where now is that so great delight abounding in the most intimate confidences; where those mutual efforts to please, and where the deep pleasures of affection; and where that union of hearts in joy and sorrow? Nevertheless, this life of mine still flickers on and, curse on it, ceases not. Alack-a-day! I have been caused to remember the time, though it is painful to remember, which was charming on account of the wonderful disclosing of the thousand virtues of my beloved,’ in which love<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">38</a></sup> swelled by the union of youth, affection, and desire, throbbed saucily in the heart, but was bashful in outward demeanour. Kuga.—And this is a verse spoken by Rama to Sité, when they were sporting on the banks of the river Mandakini, and in the forest of the mountain Chitrakuta.’ ‘This slab of rock in front of us was planted as if for thy sake, round which this vakula tree has, as it were, rained flowers.” A YF. Rama (smiling with an expression of shame, affection, and sorrow).—These boys are exceedingly innocent, but especially so as being dwellers in the forest. Ha queen! dost thou remember that place which witnessed the numerous intimate — confidences of that time. Alas I see as it were before me thy face, becoming cool by. \~ means of the dews of fatigue, gleaming with moonlike forehead, which is overspread with curls agitated by the gently moving? ' breeze of the Mandakini, the cheeks of which are radiant though not dyed with saffron, beautiful with fascinating ears, which are _ charming even in the absence of ornament. (Standing as if insensible,—then in a sad tone.) By long thinking placed as if created before us, surely even in absence a dear one produces consolation: but certainly the world is a withered desert when the delusion ceases, it is then that the heart is scorched as if in a heap of burning husks. (A voice behind the scenes).— Vacishtha, Valmiki, the queen* of Dagaratha, and also Janaka, together with Arundhati, terrified all of them at hearing of the quarrel of the boys, are coming near, tardily on account of their limbs weakened from old age and also on account of the distance of the hermitage ; though eager in spirit, slow from fatigue. Réma.—What ! the revered couple Arundhati and Vacishtha, my mother and Janaka there too? Woe is me! how indeed can<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">39</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">40</a></sup> 71 bear to see these? (Looking sadly round). Alas! by the news that my father Janaka has by chance come to this very. _place, I am struck, wretched being, as if with a thunderbolt. — I beheld that meeting of the two fathers on the auspicious festal occasion of their children’s marriage, at which Vacishtha and °' others were present, delighted on account of the desirableness of the connexion; and now that I look upon my father’s friend in such a state, and after such a great calamity has occurred, why am I not cleft in a thousand fragments? but what is intolerable to Rima ? (A voice behind the scenes).—Alas! alas! Having suddenly beheld the lord of Raghu’s race in such a state, with his splendour subsisting in majesty only, after recalling to life Janaka who swooned first, the mothers in their distress are themselves falling into a swoon. Réama.—Alas my father! Alas my mothers! Alas Janaka ! your pity is thrown away upon me, wretch that I am, for I showed no pity to her who summed up in herself the whole prosperity of the families of Raghu and Janaka. Let me go and pay my respects to them’ (with these words he rises up). Kuca and Lava.—This way, this way, let my father come.</p>
+<p>[ Exeunt all walking round with a melancholy air. Here ends the Sixth Act, called The Recognition of the Princes.</p>
+<p>ACT VIL.</p>
+<p>Enter Lakshmana. Lakshmana.—Well! well! Surely the reverend Valmiki having summoned together with us, the subjects including Brahmans, Kshatriyas, citizens, and country-people, by his power has placed here the whole world of creatures movable and immovable, consisting of the host of the chiefs of the gods, Titans, animals, and snakes, and I also have received _<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">41</a></sup> command from the noble Rama iu these words :—Dear Lakshmana! We are invited by the reverend Valmiki to behold his own composition being acted by the Apsarases, therefore go to a pleasant place on the banks of the Ganges and settle the assembly in their places. And I have made the world of creatures mortal and immortal sit down in order on appropriate seats} but lo! my noble brother comes here out of respect for Valmiki, he who has undertaken the difficult vow of a hermit, though inhabiting a kingdom for a hermitage.</p>
+<p>Enter Rama. Rdma—Dear Lakshmana! have the spectators taken their seats ? Lakshmana.—Most certainly. Réma.—But these two boys Kuga and Lava are to be honoured’ with a seat as distinguished as that of Chandraketu. Lakshmana.—On account of my knowledge of the love the king bears them I have already done so. But here is the king’s seat duly spread; let my noble brother sit down on it.</p>
+<p>(Rama sits down.) Lakshmana.—Ho! let the play begin. Manager.—Hear ! hear! The reverend Valmiki, who speaketh the thing that is, sends the following command to the world, movable and immovable creatures alike: Inasmuch as_ this is a composition prepared by us, of sanctifying character, and containing the sentiments of the Pathetic and the Marvellous, having discerned the subject thereof with inspired eye, therefore all must attend to this on account of the weightiness of the matter. Réma.—This is the meaning of what has been said. Seers behold truth in her essential form: of those reverend men the passionless intellects, full of vigour like that of ambrosia, are in no case’ baffled, therefore they are not to be suspected of error.<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">42</a></sup> (A voice behind the scenes)—Ah my husband! Ah prince Lakshmana! Here I am alone—wretched woman—unpro- - tected—the time of my delivery being near—hopeless—and the cruel wild beasts long to devour me—therefore I now, helpless one, will fling myself into the Bhagirathi. Lakshmana (aside).—Alas! ye gods! This is something strange, Manager.—The queen, the daughter of Earth, deserted in the great forest by the king, commits to the Goddess Ganga her body on which the pangs of childbirth have seized.</p>
+<p>[With these words exit Manager. Réma.—Ah queen! ah queen! Lakshmana take care that she does not do so. Lakshmana.—My noble brother, this is a play, only a play. Rdéma.—Alas queen! my dear companion in my sojourn in the Dandaka wood. It is then owing to Rama that this cruelty of fate befalls thee. Lakshmana.—My noble brother! attend at present to the subject of the play. Rdéma.—Here I am ready, hard as adamant. Then Sit&amp; enters supported by Earth and Ganga, each of them holding a boy in her arms, Rama.—Dear Lakshmana, I seem to enter unwonted and sudden gloom. Support me. The Goddesses.—Take heart, oh blessed one, thou art highly favoured with good fortune, oh princess of Videha; within the water thou hast given birth to two sons, who shall uphold the race of Raghu. Sité (recovering consciousness).—Fortunate is it that I have given birth to sons. Oh my husband! (Faints away.) Lakshmana (falling at the feet of Réma).—My noble brother. We are blessed with good fortune. The race. of Raghu has budded auspiciously. (Having observed Rdma.) Alas! alas! What do I see? My brother bathed with a continually gushing stream of tears, has fallen senseless (he proceeds to fan him). Earth.—Dear child! take heart, take heart. Sitd (recovering consciousness).—Reverend lady, who art thou, and who is this ? Earth.—This is Bhagirathi, the Protecting goddess of thy father-in-law’s race. Sttd.—Revered one, honour to thee, honour to thee. Gangd.—Obtain the auspicious fortune accumulated by thy merits. Lakshmana.—We are highly favoured. Ganga.—This is thy mother Earth. Siid—Alas mother! that I should be seen by thee in this condition. Earth.—Come darling! Come daughter! (Having embraced Sita she faints.) Lakshmana (joyfully).—F ortunate is it that my noble sisterin-law has been received into the protection of Earth and Ganga. _Réma (beholding).—This is still more touching. Ganga.—That even the goddess Earth grieves is a triumph of parental affection, or rather the truth is—this cord knitting together the world, the knot of which is the blindness of love, common to all beings, and extending through the hearts of all sentient creatures, is difficult to sunder. Darling Sita! Goddess Earth, mother of all creatures! take heart. Earth.—Goddess! Having given birth to Sits, how can I take heart # The first calamity was her dwelling a long time in the midst of the Rakshasas, but the second, her repudiation, is exceedingly hard to bear. Gangé.—What creature indeed can bar the doors’ of destiny when it is ripening to its evolution ? Earth.—Gavgi ! Well said! Or rather this was in accordance with the character of Ramabbadray that he did not pay any &gt; .e., Obstruct the occasions or opportunities. ‘Tarkavagiga reads janitor.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">43</a></sup></p>
+<p>C 92 ] regard to the hand clasped in childhood by him a child, nor to me, nor to Janaka, nor to the fire, nor to .her compliance with his every wish, nor to her progeny. Sité.—Ah! My husband is recalled to my mind. Earth —Alas! Who is thy husband ? Sité (with shame and tears).—Or rather, it is as my mother says. Réma.—Mother Earth! I am even such a one as thou sayest. Gangé.—Have mercy, Oh adorable goddess Earth! Thou art the body of the world. Why then art thou wroth with thy son-in-law like one void of understanding 2-~A terrible scandal was spread abroad among the people, and ‘as for that justification by the fiery ordeal, as it took place in the island of Lanké, how can men here be expected to believe in it? This is the precious heirloom of the race of Ikshviéku that the whole world is to be satisfied—the task is very difficult—what was that darling to do? Lakshmana.—Truly divinities have an unimpeded insight into the minds of creatures, and Gangé above all, therefore I offer thee this humble salutation. ‘ Rdéma.—Mother! Thou hast continually shown favor to the house of Bhagiratha. Earth.—Goddess, I am always favorably inclined to the race thou protectest: but the paroxysm of agitation produced by} grief for one’s offspring is difficult to resist: however I know well enough the love that Ramabhadra feels for Sits. Having abandoned darling Siti owing to the power of destiny, with tortured mind he lives only by his supernatural firmness and zeal’ for his subjects’ welfare. Réma.—Truly parents feel tenderly towards their children. Sita (weeping, in an attitude of supplication).—Let my mother take me to rest in her bosom. Rama.— What else could she say ? Gangéd.—Heaven forbid! Mayest thou live for thousands of years.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">44</a></sup> Earth.—Daughter! consider too that thou must take care of thy two sons. Sitd.—But I myself have no protector. What can I do for them ? Réma.—My heart, thou art a thing of adamant. Gangd.—How canst thou be without a protector since thou hast a husband ? Sité.—How can I be said to have a husband when I am thus illstarred ?, The two Goddesses.—How canst thou thus undervalue thyself, the world’s good genius, by association with whom the purity even of us twain is increased ? Lakhshmana.—Didst thou hear, my noble brother ? Rdma.—Let the world hear.</p>
+<p>(A noise is heard behind the scenes.) Réma.—Here is something still more strange. Sité.— Why is the whole heaven thusina blaze? Goddesses.— Ah ! the cause is evident. Those very weapons of which Krigésva, Vigvamitra, and Rama have successively been the masters, are appearing together with the stupefying arms. (A voice behind the scenes).—Queen Sita! we salute thee, for to these two sons do we resort, as spake the king the descendant of Raghu on beholding the picture., Stta.—Auspiciously do the weapon-gods flash upon my sight. Lakshmana.—My noble brother said—* They shall certainly now attend upon thy offspring.” Réma.—Honour to you, excellent arms, we are fortunate on account of your favouring us—when thought of you must attend upon the two boys, good luck be with you. The waves of grief broken by the confluence of astonishment and joy, being agitated, make my state now passing wonderful. The two Goddesses.—Rejoice daughter! Thy sons have now become equal to Ramabhadra. Sité.—Adorable goddesses! who shall perform for these the ceremonies necessary for Kshatriyas ? Rama.—Lo Sitd, who has augmented the race of these Raghavas protected by Vagishtha, alas! even she does not find one. to perform the sacraments for her sons. Ganga.—Oh my daughter, what need is there of this thought ? For as soon as they are weaned, we two shall commit these children to the care of the reverend Valmiki. He will perform for them all that is needful for a Kshatriya.; Valmiki is even like the two rishis, Vagishtha and Angirasa,’ being the priest of both the two families, that of Raghu and that of Janaka, . Réma.—A happy thought of the adorable goddess. Lakshmana.—My noble brother, I tell thee the truth; I recognize the boys Kuca and Lava as thy sons by these several characteristics. ; i For these two, possessing the weapons from ‘their birth, of heroic mould, had the ceremonies performed for them by the muni Valmiki, and are now twelve years old. Rama.—My dear brother, in the consideration of this my heart wavers to and fro, and I am stupefied. Earth.—Come, my daughter, sanctify by thy presence the regions below the earth. Rama.—Ah my dear one, thou art gone to another world. Sité.—Let my mother take me to a long rest in her bosom. I am not able to endure the so terrible vicissitudes of the world of living beings. Rdama.—What will the answer be ? Earth.—I bid thee wait until thy two sons are weaned, afterwards do as it shall seem good to thee. Ganga.—So be it.</p>
+<p>[Exeunt Gangé, Earth, and Sitd. Réma.—What! has the death of Sita actually taken place ? Ah queen! Ah dear companion in my sojourn in the Dandaka wood! Ah goddess of virtue! Art thou gone to another world ? (He sivoons away.) Lakshmana.—Velp, reverend Valmiki! Is this? the object of thy poem ?</p>
+<p>atananda.<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">45</a></sup> (A voice behind the scenes).—Let the musical instruments be removed. Oh mortal living creatures, with movable and immovable beings, behold; a sanctifying wonder has been ordered by the reverend and great rishi Valmiki. Lakshmana (observing).—The water of Ganga is agitated as if with a churning stick, and the sky is crowded with divine rishis, Wonderful ! the noble queen together with the goddesses Gang4 and Earth rise from the water. (Again a voice behind the scenes).— Arundhati, worthy of the world’s reverence, do a favour to us Ganga and Earth, we hereby commit to thee Sita thy daughter-in-law, faithful to her vows. Lakshmana.—Marvellous is this sight, marvellous indeed ! Look! look! Alas even now my noble brother does not recover consciousness,</p>
+<p>Enter Arundhati and Sité. Arundhati.—Hasten dear princess of Videha, abandon thy natural bashfulness ; come recall to life my darling with hand of which the touch is dear. Sita (coming up in an agitated manner and touching Réma).— Let my husband recover consciousness, Réma (recovering his senses with a joyful expression).—Ha! what is this? (after beholding the queen, with joy and astonishment.) What! the queen? (with a bashful smile) My mother, Arundhati, and all the revered ones, together with Rishyagringa and Oanté rejoicing. Arundhati—My son! here is this tutelary divinity of the house of Bhagiratha, the propitious Ganga. Gangd.—Lord of the world, Ramabhadra, remember thy address to me when thou wast looking at the picture,—* Do thou, Oh Mother, be careful to think kindly upon Sita, according to right, even as Arundhati behaves to her daughter-in-law.” In this respect I have done my duty. Arundhati.—There is thy mother-in-law the adorable Earth. (A voice behind the scenes).—And thou didst say, Oh prince, (may thy days be many) when thou did’st abandon my darling Sita,—‘* Ob revered mother Earth, look with pity upon thy honourable daughter Janaki.” Since that time I have performed the command of my dear son and lord. Rama.—How can it be that, after committing a great crime, I am still pitied by the revered goddesses? (He prostrates himself before them.) Arundhati.—Ho! ho! citizens and country-people, may this queen Sita, daughter-in-law of the race of the Sun, sprung from a sacrifice to the gods, who has been committed to me Arundhati with such words of praise by the revered Ganga and Earth, and whose chaste behaviour was before established by the adorable fire, and who was praised by the immortals together with Brahmé, be received or not? What think you, gentlemen ? Lakskhmana.—The subjects having been thus reproved by the revered Arundhati, and the whole collection of creatures’ do obeisance to the noble queen, and the guardians of the world and the seven Rishis worship her with showers of blossoms. Arundhatt.—Rémachandra, lord of earth Appoint according to law thy beloved, the sanctifying original of the golden image,* as fellow-worshipper with thee in the sacrifice. Sitd (to herself).—My husband knows how to remove the grief of Sita. ', Réma.—It shall be as the reverend mother commands. Lakshmana.—I have attained the object of my life. Sitd.—I am restored to life. Lakshmana.—Noble queen! Lo the shameless Lakshmana offers thee his homage. Sité.—Dear prince, though thou be such,’ live long.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">46</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">47</a></sup><sup id="fnref:p109-3"><a class="footnote-ref" href="#fn:p109-3">48</a></sup> Arundhati.—Reverend Valmiki,’ let Kuga and Lava, the two sons sprung from the womb of Sité, be led to Ramabhadra.</p>
+<p>[Exit Arundhatt. Rama and Lakshmana (having beheld them).—Fortunately it is as we thought. Sita (bewildered and weeping).—Where then are my sons?</p>
+<p>Enter Valmiki with Kuca and Lava. Valnthi.—Dear boys, Kuga and Lava! here is Rama your father, Lakshmana your youngest uncle, the queen Sita your mother, here is the royal sage Janaka your maternal grandfather. Sita (looking at him with joy, pity, and astonishment).— What! my father ? Kuga and Lava.—Oh father ! oh mother ! oh grandfather ! Rama (embracing them joyfully).—Iudeed, boys, you have been obtained by merit. Sité.—Come son Kuga, come son Lava, again, after a long time, embrace your mother, who has entered upon a second life. The Princes (having done so).—IIappy are we. Sité (addressing Valmiki).—Revered one, I adore thee. Vélmiki.— Daughter, mayest thou long continue in thy present state of happiness. Sita.—Oh Mother! my father, the spiritual guide of the family, my mother-in-law, the noble princess Canta, the propitious feet of my husband, together with Lakshmana, and Kuca, and Lava, are beheld at the same time, therefore I am full of joy.</p>
+<p>(A noise behind the scenes.) Vilmihi (rising up and looking).—The lord of Mathura has arrived having slain Lavana. Lakshmana,—Fortunate events bring other such in their train.<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">49</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">50</a></sup></p>
+<p>Réma.—Though experiencing all this I cannot bring myself to believe it; however this is the nature of prosperous occurrences,</p>
+<p>Vélmthi—Speak Raémabhadra ! What further service can I do to please thee ? Rdma.—Is there any pleasing service possible beside what is already done? Nevertheless let this take place. May this very lay purify from sins and increase blessings, being auspicious and charming like the mother of the world and 7.20 _like Gangé, may wise men behold this poem of V4lmiki, the - poet of ripe wisdom, who knows the verbal revelation of Brahma, while it has its true character brought out by acting.”</p>
+<p>[Exeunt omnes,</p>
+<p>Here ends the Seventh Act, called Union,<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">51</a></sup></p>
+<p>This book is a preservation photocopy. It was produced on Hammermill Laser Print natural white, a 60 # book weight acid-free archival paper which meets the requirements of</p>
+<p>ANSI/NISO Z39.48-1992 (permanence of paper)</p>
+<p>Preservation photocopying and binding</p>
+<p>Acme Bookbinding</p>
+<p>Charlestown, Massachusetts jaa)</p>
+<p>1996</p>
+<p>3 2044 025 035 3</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="745" height="1076">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="745" height="1076">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0115.jpg" alt="Page 115 of the scan: a picture, a plate or a page with little text." loading="lazy" width="745" height="1076">
+<figcaption><strong>Scan page 115.</strong> Page 115 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0116.jpg" alt="Page 116 of the scan: a picture, a plate or a page with little text." loading="lazy" width="745" height="1076">
+<figcaption><strong>Scan page 116.</strong> Page 116 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 80–116 of the <a href="https://archive.org/details/uttararmacharit00bhavgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>Aprasiddha may be taken to mean—unknown, not famous,&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Cp. Raghuvanga, canto vii, stanza 51. mounted on elephants, horses and cars, against this one footman;&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Badava—a being consisting of flame, but with the head of a mare, who sprang from the thighs of Urva, and was received by the ocean. ? Literally—honour by fighting with him, &gt; Benfey translates it—having taken his aim.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>Literally—arisen with double motion.&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>3.e., employed to behold objects.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>Ajitaviryam == with invincible power. Probably this description is borrowed from the phenomena of a tropical storm.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>Or terrible and boisterous as those which are to arise at the end of the kalpa.&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Or “ is like a kadamba flower with its hair erect.” Pandit I. C. Vidyasa gara explains the passage, “when my frame through desire of embracing it, has its fell of hair erect with longing for union.” The idea is so utterly un-English that it is difficult to express in our language, obtained the glory of worthy representatives.”&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>Or more literally —‘* continuance.”&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Or “ longing for battle” may be the predicate.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>Called Mattrévaruna, as being descended from Mitra and Varuna.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Or according to Tarkavagiga’s reading—as to be envious even against sacrifices. ? According to English ideas be would be called “ uncle.”&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Dakshind = a sacrificial fee given to Brahmans. The passage might be translated ‘the actions of my father agreeable (or clever in) giving complete (paryépta) security to the seven worlds.”&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>i.e., there is nothing in Réma's exploits worth mentioning. The “old men” are Rama and others.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-3">
+<p>Vidyas4gara takes paddni to refer to the “ three paces huge which Rama hack recoiled.” Rama shot an arrow into the breast of Bali, the son of Indra, while he was fighting wilh Sugriva—a proceeding forbidden in the laws of Manu.</p>
+<p>Zon fp Bm Ce&#160;<a class="footnote-backref" href="#fnref:p88-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>Literally = the fastening of the circle of their hair. possession of inestimable value.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Civa’s third eye was situated in his forehead. Twashtri sharpened the sun on his grindstone. The Spirit enquires if Civa is about to consume the world.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Jarjarita == broken.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>Vidyasagara explains dhvajénkuga as the pole of the banner. Tarkavagica takes ankuga with pata, so as to mean shaped like an ankuga, t.c., an elephantdriver's hook. Anguka, another reading, means banner-cloth.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Benfey explains it = returning.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>The modern school of the Vedanta is that founded by (unkara Acharya. It rigidly maintains adwaita, i.e, that nothing exists except Brahma; all else—matter, souls, even [gwara or the personal Divine Being—is the product of ignorance, and as unreal as the snake which the mistaken traveller fancies in a rope.—Cowell’s Elphinstone, p. 123.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-3">
+<p>Tarkavdgica reads yotrduchala, the end of the yoke band.&#160;<a class="footnote-backref" href="#fnref:p91-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Or joyfully.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Or prakdnda may mean “scion.”&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>The lotus is soft and delicate, the moongem hard.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>More literally—who are these! (pluralis majestatis.) C. Surely these are the feet of my father.,&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-3">
+<p>Téta—includes paternal uncles as well as father. Lava little suspects the truth he is uttering.&#160;<a class="footnote-backref" href="#fnref:p93-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>So Benfey ; but Pandit I. C. Vidydsagara explains it—“ let the flames of the arms (or the flaming arms) of the warrior-caste to-day be extinguished.”&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Or “striking.”&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>Offered in the Acvamedha and other sacrifices.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Literally, that treasure-house, the Vedas.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>ge. there is no degradation in showing to Rama the respect I show tu - my spiritual teacher. Tarkav&amp;giga reads karantyv. 1 must show respect even to a Kshatriya.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>'Larkavdgiga reads prdmodikam (charming) for présddiham, and for vyavtvritat vyavivrinat == pleased. Prdsddikam may mean fall of purity.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Chetanddhdtuh = the soul which is the animating principle of the body (appositional compound), or == the soul as the origin of sensuous perception and consciousness. &gt; Vidyashgara explains ketayant: as equivalent to alankurvanti = adorn. The fact of their beautiful bodies being so adorned is another sign of imperial rank,&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Or the plump neck of a pigeon. ? Or straight shoulders—the compound forms an adjective qualifying vapuh.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>Literally, to be inferred by cleverness,&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-3">
+<p>A sign of courage,&#160;<a class="footnote-backref" href="#fnref:p98-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Or skilful exceedingly in revealing the virtues of my beloved.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>Or vana may be taken as “ water” with Mandakini, and as “ wood” with Chitraktita. - 2 Or “the gentle breeze of the Mandakini which had arisen.”&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Literally, queens ; pluralis majestatis.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Or perhaps “ recover them.”&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Literally, caused to obtain.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Translate: Who indeed can bar the doors of the destiny of any creature when it is ripening to its evolution ?&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Or by the good fortune of his subjects.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>? Namely, to make the king faint.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Indra, Agni, Yama, Suirya, Varuna, Pavana or Vayu, Kuvera, Soma or Chandra. Indra is the guardian of the Hast, Agni of the South-East, and so&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>Tarkavégica takes it—“ of holy nature, in the place of the golden image.”&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-3">
+<p>Though thou wert so cruel as to abandon me in the forest.&#160;<a class="footnote-backref" href="#fnref:p109-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Some take it—invest Kuga and Lava, the sons of Bamabhades, with the&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>sacred thread.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Or as it stands in Tarkavdgica’s edition: ‘“ As for this lay, which purifies from sin and increases blessings, which is auspicious and charming like the mother of the world and like Ganga, let wise men, taking different parts, illustrate this same with acting—this utterance of the poet of ripe wisdom knowing the verbal revelation of Brahma.’ The poet is Valmiki or Bhavabhuti. [Skt.] 1914 "IAN 31.1974</p>
+<p>CALCUTTA: PRINTED BY [Skt.] &amp; Co,&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="act-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. ACT. IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. ACT. IV
+</div>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
